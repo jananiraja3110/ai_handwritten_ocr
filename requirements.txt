@@ -1,0 +1,9 @@
+Python 
+NumPy 
+OpenCV 
+pytesseract 
+Tesseract OCR Engine
+re 
+ReportLab 
+os 
+json
